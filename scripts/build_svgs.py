@@ -313,7 +313,7 @@ def headers(sections):
                 f'<rect x="{fmt(x0)}" y="31.5" width="90" height="2" rx="1" fill="url(#gSheen)" opacity="0"><set attributeName="opacity" to="1" begin="0s"/>'
                 f'<animateTransform attributeName="transform" type="translate" values="0 0;{fmt(travel)} 0;0 0" dur="5s" repeatCount="indefinite" '
                 f'calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></rect>']
-        svg(f"h-{key}.svg", W, H, f"{num} {title}", f"{num} {title}", "\n".join(body))
+        svg(f"h-{num}-{key}.svg", W, H, f"{num} {title}", f"{num} {title}", "\n".join(body))
 
 
 # ==== about ===============================================================================

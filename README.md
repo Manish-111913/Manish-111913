@@ -5,7 +5,7 @@
 
 <br>
 
-<p align="center"><img src="./assets/h-about.svg" alt="About" width="100%"></p>
+<p align="center"><img src="./assets/h-01-about.svg" alt="About" width="100%"></p>
 
 <p align="center">
 Every product has three layers: the screen people use, the server behind it and the cloud it runs on.<br>
@@ -17,13 +17,13 @@ currently a Software Engineer &amp; Full Stack Intern.
 
 <br>
 
-<p align="center"><img src="./assets/h-stack.svg" alt="Tech stack" width="100%"></p>
+<p align="center"><img src="./assets/h-02-stack.svg" alt="Tech stack" width="100%"></p>
 
 <p align="center"><img src="./assets/stack.svg" alt="Languages: C++, Java, JavaScript, TypeScript, HTML5, CSS3. Frontend: React, Next.js, Tailwind CSS, Bootstrap. Backend and data: Node.js, Express, PostgreSQL, MySQL, MongoDB, Redis, REST APIs and WebSockets. Cloud: AWS, Vercel, Netlify, Firebase, Render. DevOps and tools: Docker, Jenkins, CI/CD, Git, GitHub, VS Code. AI-native editors: Cursor, Antigravity. Currently learning deep learning, container orchestration and multi-agent systems." width="100%"></p>
 
 <br>
 
-<p align="center"><img src="./assets/h-contact.svg?v=3" alt="Contact" width="100%"></p>
+<p align="center"><img src="./assets/h-03-contact.svg" alt="Contact" width="100%"></p>
 
 <p align="center">
 <a href="https://manish-chi.vercel.app/"><img src="./assets/pill-portfolio.svg" alt="Portfolio" width="156"></a>
