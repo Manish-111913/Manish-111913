@@ -44,7 +44,6 @@ MARQUEE = ["FULL STACK DEVELOPMENT", "CLOUD ENGINEERING", "RETRIEVAL-AUGMENTED G
 SECTIONS = [
     ("about", "ABOUT", "what I do, in plain words"),
     ("stack", "TECH STACK", "the tools I build with"),
-    ("projects", "PROJECTS", "nine systems: what each does, how it works and why"),
     ("contact", "CONTACT", "let's talk"),
 ]
 
