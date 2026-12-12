@@ -23,7 +23,7 @@ currently a Software Engineer &amp; Full Stack Intern.
 
 <br>
 
-<p align="center"><img src="./assets/h-contact.svg" alt="Contact" width="100%"></p>
+<p align="center"><img src="./assets/h-contact.svg?v=3" alt="Contact" width="100%"></p>
 
 <p align="center">
 <a href="https://manish-chi.vercel.app/"><img src="./assets/pill-portfolio.svg" alt="Portfolio" width="156"></a>
